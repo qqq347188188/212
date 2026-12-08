@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 机器人图标 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30
+        C44.6,30 37,37.6 37,47v10c0,3.3 2.7,6 6,6h4v8c0,2.2 1.8,4 4,4h8c2.2,0 4,-1.8 4,-4v-8h4c3.3,0 6,-2.7 6,-6v-10
+        C71,37.6 63.4,30 54,30z"/>
+    <!-- 眼睛 -->
+    <path
+        android:fillColor="#4F8CFF"
+        android:pathData="M48,44
+        c-2.8,0 -5,2.2 -5,5s2.2,5 5,5 5,-2.2 5,-5
+        S50.8,44 48,44z"/>
+    <path
+        android:fillColor="#4F8CFF"
+        android:pathData="M60,44
+        c-2.8,0 -5,2.2 -5,5s2.2,5 5,5 5,-2.2 5,-5
+        S62.8,44 60,44z"/>
+    <!-- 嘴巴 -->
+    <path
+        android:fillColor="#4F8CFF"
+        android:pathData="M48,55
+        c2.2,-1.8 5.8,-1.8 8,0
+        c2.2,1.8 2.2,4.6 0,6.4
+        c-2.2,1.8 -5.8,1.8 -8,0
+        c-2.2,-1.8 -2.2,-4.6 0,-6.4z"/>
+</vector>
